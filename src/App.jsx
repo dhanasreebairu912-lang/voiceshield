@@ -22,7 +22,7 @@ const Recognition =
     ? window.SpeechRecognition || window.webkitSpeechRecognition
     : null;
 
-const API_BASE = import.meta.env.VITE_API_URL || "http://localhost:4000";
+const API_BASE = import.meta.env.VITE_API_URL || "https://voiceshield-frontend-xnl6.onrender.com/";
 const CONTACTS_STORAGE_KEY = "voiceshield_contacts_v5";
 
 function formatClock(sec) {
