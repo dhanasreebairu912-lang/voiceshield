@@ -220,7 +220,7 @@ export default function App() {
           title: "SMS Not Sent",
           message:
             data.error ||
-            "Could not send SMS. Check that the Express server and Twilio credentials are running.",
+            "SMS could not be sent. Please check the SMS provider configuration.",
           results: data.results || []
         });
       }
